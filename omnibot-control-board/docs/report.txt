@@ -1,0 +1,195 @@
+Info: Processing symbol 'BT1:'.
+Info: Processing symbol 'M5:'.
+Info: Processing symbol 'C1:'.
+Info: Processing symbol 'U2:Package_TO_SOT_SMD:SOT-223-3_TabPin2'.
+Info: Processing symbol 'C2:'.
+Info: Processing symbol 'J1:Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical'.
+Info: Processing symbol 'C3:'.
+Info: Processing symbol 'M6:'.
+Info: Processing symbol 'C4:'.
+Info: Processing symbol 'U1:Package_QFP:LQFP-48_7x7mm_P0.5mm'.
+Info: Processing symbol 'C5:'.
+Info: Processing symbol 'R1:'.
+Info: Processing symbol 'C6:'.
+Info: Processing symbol 'U3:Package_TO_SOT_SMD:SOT-223-3_TabPin2'.
+Info: Processing symbol 'C7:'.
+Info: Processing symbol 'M4:'.
+Info: Processing symbol 'C8:'.
+Info: Processing symbol 'R2:'.
+Info: Processing symbol 'D1:Diode_SMD:D_SOD-523'.
+Changed U3 value from SOT-223-3_TabPin2 to AMS1117-5.0.
+Updated U3 symbol association from  to /d14724bc-b2e4-4e7b-8155-d8e4cb07861c.
+Updated U3 fields.
+Updated U3 sheetname to 'Root'.
+Updated U3 sheetfile to 'Omnibot.kicad_sch'.
+Updated U3 footprint filters to 'SOT?223*TabPin2*'.
+Add net PWR.
+Connected U3 pin 2 to PWR.
+Connected U3 pin 1 to GND.
+Added D1 (footprint 'Diode_SMD:D_SOD-523').
+Changed REF** reference designator to D1.
+Changed D1 value from D_SOD-523 to 1N4148WT.
+Updated D1 symbol association from  to /2002583f-6c63-4825-960d-98f69a478220.
+Updated D1 fields.
+Updated D1 sheetname to 'Root'.
+Updated D1 sheetfile to 'Omnibot.kicad_sch'.
+Updated D1 footprint filters to 'D*SOD?523*'.
+Add net Net-(BT1-+).
+Connected D1 pin 1 to Net-(BT1-+).
+Connected D1 pin 2 to Net-(BT1-+).
+Added J1 (footprint 'Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical').
+Changed REF** reference designator to J1.
+Changed J1 value from Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical to Conn_ARM_SWD_TagConnect_TC2030-NL.
+Updated J1 symbol association from  to /cc3e8c4a-1996-4c8b-9882-545b223424bb.
+Updated J1 fields.
+Updated J1 sheetname to 'Root'.
+Updated J1 sheetfile to 'Omnibot.kicad_sch'.
+Updated J1 footprint filters to '*TC2030*'.
+Add net Net-(J1-SWCLK).
+Connected J1 pin 4 to Net-(J1-SWCLK).
+Add net Net-(J1-SWDIO).
+Connected J1 pin 2 to Net-(J1-SWDIO).
+Add net unconnected-(J1-~{RESET}-Pad3).
+Connected J1 pin 3 to unconnected-(J1-~{RESET}-Pad3).
+Add net unconnected-(J1-SWO-Pad6).
+Connected J1 pin 6 to unconnected-(J1-SWO-Pad6).
+Add net Net-(J1-VCC).
+Connected J1 pin 1 to Net-(J1-VCC).
+Add net GND.
+Connected J1 pin 5 to GND.
+Add net Net-(U3-VI).
+Connected U3 pin 3 to Net-(U3-VI).
+Connected U3 pin 2 to PWR.
+Added U1 (footprint 'Package_QFP:LQFP-48_7x7mm_P0.5mm').
+Changed REF** reference designator to U1.
+Changed U1 value from LQFP-48_7x7mm_P0.5mm to STM32F103C8Tx.
+Updated U1 symbol association from  to /d9820f12-bfec-4526-98ed-18b2f4fb6bee.
+Updated U1 fields.
+Updated U1 sheetname to 'Root'.
+Updated U1 sheetfile to 'Omnibot.kicad_sch'.
+Updated U1 footprint filters to 'LQFP*7x7mm*P0.5mm*'.
+Add net unconnected-(U1-VSSA-Pad8).
+Connected U1 pin 8 to unconnected-(U1-VSSA-Pad8).
+Add net unconnected-(U1-PB14-Pad27).
+Connected U1 pin 27 to unconnected-(U1-PB14-Pad27).
+Add net unconnected-(U1-PC13-Pad2).
+Connected U1 pin 2 to unconnected-(U1-PC13-Pad2).
+Add net unconnected-(U1-PD1-Pad6).
+Connected U1 pin 6 to unconnected-(U1-PD1-Pad6).
+Add net Net-(U1-VSS-Pad23).
+Connected U1 pin 23 to Net-(U1-VSS-Pad23).
+Add net unconnected-(U1-PB4-Pad40).
+Connected U1 pin 40 to unconnected-(U1-PB4-Pad40).
+Add net unconnected-(U1-PB3-Pad39).
+Connected U1 pin 39 to unconnected-(U1-PB3-Pad39).
+Add net unconnected-(U1-PC14-Pad3).
+Connected U1 pin 3 to unconnected-(U1-PC14-Pad3).
+Add net unconnected-(U1-PB12-Pad25).
+Connected U1 pin 25 to unconnected-(U1-PB12-Pad25).
+Add net unconnected-(U1-PD0-Pad5).
+Connected U1 pin 5 to unconnected-(U1-PD0-Pad5).
+Add net Net-(U1-BOOT0).
+Connected U1 pin 44 to Net-(U1-BOOT0).
+Add net unconnected-(U1-PA12-Pad33).
+Connected U1 pin 33 to unconnected-(U1-PA12-Pad33).
+Add net unconnected-(U1-PB11-Pad22).
+Connected U1 pin 22 to unconnected-(U1-PB11-Pad22).
+Add net unconnected-(U1-PB5-Pad41).
+Connected U1 pin 41 to unconnected-(U1-PB5-Pad41).
+Add net unconnected-(U1-VBAT-Pad1).
+Connected U1 pin 1 to unconnected-(U1-VBAT-Pad1).
+Add net unconnected-(U1-PA5-Pad15).
+Connected U1 pin 15 to unconnected-(U1-PA5-Pad15).
+Add net unconnected-(U1-PA0-Pad10).
+Connected U1 pin 10 to unconnected-(U1-PA0-Pad10).
+Add net unconnected-(U1-PC15-Pad4).
+Connected U1 pin 4 to unconnected-(U1-PC15-Pad4).
+Add net unconnected-(U1-PB0-Pad18).
+Connected U1 pin 18 to unconnected-(U1-PB0-Pad18).
+Add net unconnected-(U1-PB2-Pad20).
+Connected U1 pin 20 to unconnected-(U1-PB2-Pad20).
+Add net Net-(M5-PWM).
+Connected U1 pin 30 to Net-(M5-PWM).
+Add net unconnected-(U1-PB15-Pad28).
+Connected U1 pin 28 to unconnected-(U1-PB15-Pad28).
+Add net unconnected-(U1-PB9-Pad46).
+Connected U1 pin 46 to unconnected-(U1-PB9-Pad46).
+Add net unconnected-(U1-VDD-Pad48).
+Connected U1 pin 48 to unconnected-(U1-VDD-Pad48).
+Connected U1 pin 35 to Net-(U1-VSS-Pad23).
+Add net unconnected-(U1-PA15-Pad38).
+Connected U1 pin 38 to unconnected-(U1-PA15-Pad38).
+Add net unconnected-(U1-PA6-Pad16).
+Connected U1 pin 16 to unconnected-(U1-PA6-Pad16).
+Add net unconnected-(U1-VDDA-Pad9).
+Connected U1 pin 9 to unconnected-(U1-VDDA-Pad9).
+Add net unconnected-(U1-PA2-Pad12).
+Connected U1 pin 12 to unconnected-(U1-PA2-Pad12).
+Add net unconnected-(U1-PA11-Pad32).
+Connected U1 pin 32 to unconnected-(U1-PA11-Pad32).
+Add net unconnected-(U1-PA4-Pad14).
+Connected U1 pin 14 to unconnected-(U1-PA4-Pad14).
+Connected U1 pin 47 to Net-(U1-VSS-Pad23).
+Add net unconnected-(U1-PB10-Pad21).
+Connected U1 pin 21 to unconnected-(U1-PB10-Pad21).
+Add net unconnected-(U1-PB7-Pad43).
+Connected U1 pin 43 to unconnected-(U1-PB7-Pad43).
+Add net unconnected-(U1-PA1-Pad11).
+Connected U1 pin 11 to unconnected-(U1-PA1-Pad11).
+Add net unconnected-(U1-PB8-Pad45).
+Connected U1 pin 45 to unconnected-(U1-PB8-Pad45).
+Connected U1 pin 37 to Net-(J1-SWCLK).
+Add net unconnected-(U1-VDD-Pad36).
+Connected U1 pin 36 to unconnected-(U1-VDD-Pad36).
+Add net Net-(C3-Pad1).
+Connected U1 pin 24 to Net-(C3-Pad1).
+Connected U1 pin 34 to Net-(J1-SWDIO).
+Add net unconnected-(U1-PB13-Pad26).
+Connected U1 pin 26 to unconnected-(U1-PB13-Pad26).
+Add net Net-(U1-NRST).
+Connected U1 pin 7 to Net-(U1-NRST).
+Add net unconnected-(U1-PA3-Pad13).
+Connected U1 pin 13 to unconnected-(U1-PA3-Pad13).
+Add net unconnected-(U1-PB6-Pad42).
+Connected U1 pin 42 to unconnected-(U1-PB6-Pad42).
+Add net Net-(M6-PWM).
+Connected U1 pin 31 to Net-(M6-PWM).
+Add net unconnected-(U1-PA7-Pad17).
+Connected U1 pin 17 to unconnected-(U1-PA7-Pad17).
+Add net unconnected-(U1-PB1-Pad19).
+Connected U1 pin 19 to unconnected-(U1-PB1-Pad19).
+Add net Net-(M4-PWM).
+Connected U1 pin 29 to Net-(M4-PWM).
+Added U2 (footprint 'Package_TO_SOT_SMD:SOT-223-3_TabPin2').
+Changed REF** reference designator to U2.
+Changed U2 value from SOT-223-3_TabPin2 to AMS1117-3.3.
+Updated U2 symbol association from  to /5d9abe9d-31b1-4d4e-9d80-efe3e3308ab6.
+Updated U2 fields.
+Updated U2 sheetname to 'Root'.
+Updated U2 sheetfile to 'Omnibot.kicad_sch'.
+Updated U2 footprint filters to 'SOT?223*TabPin2*'.
+Add net Net-(U2-VO).
+Connected U2 pin 2 to Net-(U2-VO).
+Connected U2 pin 2 to Net-(U2-VO).
+Add net Net-(U2-VI).
+Connected U2 pin 3 to Net-(U2-VI).
+Connected U2 pin 1 to GND.
+Added U3 (footprint 'Package_TO_SOT_SMD:SOT-223-3_TabPin2').
+Changed REF** reference designator to U3.
+Error: Cannot add BT1 (no footprint assigned).
+Error: Cannot add C1 (no footprint assigned).
+Error: Cannot add C2 (no footprint assigned).
+Error: Cannot add C3 (no footprint assigned).
+Error: Cannot add C4 (no footprint assigned).
+Error: Cannot add C5 (no footprint assigned).
+Error: Cannot add C6 (no footprint assigned).
+Error: Cannot add C7 (no footprint assigned).
+Error: Cannot add C8 (no footprint assigned).
+Error: Cannot add M4 (no footprint assigned).
+Error: Cannot add M5 (no footprint assigned).
+Error: Cannot add M6 (no footprint assigned).
+Error: Cannot add R2 (no footprint assigned).
+Error: Cannot add R1 (no footprint assigned).
+
+
+Info: Total warnings: 0, errors: 14.
